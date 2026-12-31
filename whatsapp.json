@@ -1,0 +1,17 @@
+{
+  "version": "2.2.0",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/metawee/cws-releases/releases/download/whatsapp-2.2.0/CWS-WhatsApp-Mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIENXUwpSVVFYNWNHSDVicFRtcm9jMDc5NjJmL3RXaE5DM1FSZDlOMkxNOG9kTitzb3JjWUNsUmMrRVBnK1A2eVVqUDN5YVM2UjVXRFJPdEwvZmpJVjFKV0xpSGpGQ2lEUlB4ZVMvUVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg3MTI2NTEJZmlsZTpDV1MtV2hhdHNBcHAtTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApHV0RhakpzbmUvay9NV0hHYkIrMjdGQ1Ava3I1T01Xb1N6R1B0eWNaNmN3em0zb1Vhd2hhMHVnaUYxc1djV0Yrb0RNMTk5TjVxT0VWWXVaMWVCbEpCdz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/metawee/cws-releases/releases/download/whatsapp-2.2.0/CWS-WhatsApp-Mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIENXUwpSVVFYNWNHSDVicFRtcm9jMDc5NjJmL3RXaE5DM1FSZDlOMkxNOG9kTitzb3JjWUNsUmMrRVBnK1A2eVVqUDN5YVM2UjVXRFJPdEwvZmpJVjFKV0xpSGpGQ2lEUlB4ZVMvUVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg3MTI2NTEJZmlsZTpDV1MtV2hhdHNBcHAtTWFjLmFwcC50YXIuZ3oJdmVyc2lvbjoyLjIuMApHV0RhakpzbmUvay9NV0hHYkIrMjdGQ1Ava3I1T01Xb1N6R1B0eWNaNmN3em0zb1Vhd2hhMHVnaUYxc1djV0Yrb0RNMTk5TjVxT0VWWXVaMWVCbEpCdz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/metawee/cws-releases/releases/download/whatsapp-2.2.0/CWS-WhatsApp-Windows-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIENXUwpSVVFYNWNHSDVicFRtZ0oydkNWa21LaGcrZ1JFVFhETFZhL25CdUlpSTgwZzlHbnhwdXhFa1ZmL055cnhvQUhmNytaZ3NYejl5ZEg3VC9pMjVBSHBzaGo4M1VDWTJpanE0dzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg3MTI2NTEJZmlsZTpDV1MtV2hhdHNBcHAtV2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjoyLjIuMApBU0JFa0QvblRISldlbFc0NVZmV0VuZVY2U1VXWXN5V0xaY2szRDZSaW5vdmZRYXNkVDhXTGQwWTJrYmdxMExFTVVTYVRCRkIyeGhncWt3UHJKT1NEUT09Cg=="
+    }
+  }
+}
